@@ -1,0 +1,12 @@
+{
+  "input_rows": 1286,
+  "feature_rows": 1286,
+  "dropped_rows": 0,
+  "duration_unit_assumption": "seconds",
+  "session_source_column": "foreground_app_count",
+  "app_duration_source_column": "foreground_apps_and_durations",
+  "hdbscan_backend": "sklearn.cluster.HDBSCAN",
+  "dataset_name": "collected",
+  "source_csv": "collected.csv",
+  "silhouette_sample_size": 4000
+}

@@ -1,0 +1,2 @@
+dataset,source_csv,n_rows,scaler,feature_range,model,eps,min_samples,n_clusters,n_noise,noise_ratio,silhouette,davies_bouldin,note
+baseline_train,mendeley_v5.csv,9793,minmax,"(0.0, 1.0)",DBSCAN,0.05,12,2,6,0.0006126825283365669,0.6895450029358199,0.25948520807934045,

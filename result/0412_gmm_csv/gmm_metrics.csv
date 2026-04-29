@@ -1,0 +1,2 @@
+dataset,source_csv,n_rows,scaler,feature_range,model,n_components,covariance_type,n_clusters,silhouette,davies_bouldin,bic,aic,note
+baseline_train,mendeley_v5.csv,9793,minmax,"(0.0, 1.0)",GaussianMixture,3,diag,3,0.6933940641039612,0.6149033562348795,-100414.68391295116,-100515.33583668325,

@@ -1,0 +1,29 @@
+{
+  "hdbscan_backend": "sklearn.cluster.HDBSCAN",
+  "datasets": {
+    "mendeley_v5": {
+      "input_rows": 9793,
+      "feature_rows": 9793,
+      "dropped_rows": 0,
+      "duration_unit_assumption": "minutes",
+      "session_source_column": "foreground_app_count",
+      "app_duration_source_column": "foreground_apps_and_durations",
+      "hdbscan_backend": "sklearn.cluster.HDBSCAN",
+      "dataset_name": "mendeley_v5",
+      "source_csv": "mendeley_v5.csv",
+      "silhouette_sample_size": 4000
+    },
+    "collected": {
+      "input_rows": 1286,
+      "feature_rows": 1286,
+      "dropped_rows": 0,
+      "duration_unit_assumption": "seconds",
+      "session_source_column": "foreground_app_count",
+      "app_duration_source_column": "foreground_apps_and_durations",
+      "hdbscan_backend": "sklearn.cluster.HDBSCAN",
+      "dataset_name": "collected",
+      "source_csv": "collected.csv",
+      "silhouette_sample_size": 4000
+    }
+  }
+}

@@ -1,0 +1,4 @@
+dataset,cluster,count,ratio
+baseline_train,0,1250,0.12764219340345145
+baseline_train,1,7424,0.7580925150617788
+baseline_train,2,1119,0.11426529153476973

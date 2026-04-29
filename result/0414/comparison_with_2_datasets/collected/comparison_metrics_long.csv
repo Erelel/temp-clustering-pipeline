@@ -1,0 +1,10 @@
+dataset,feature_combination,algorithm,silhouette,dbi,n_clusters_used,noise_count,n_samples,note
+collected,Combination 1 (2D): focus_intensity + SFI,KMeans,0.5510973995484364,0.5856544775874307,4,0,1286,
+collected,Combination 1 (2D): focus_intensity + SFI,GMM,0.4302850072039996,2.8772960535648426,4,0,1286,
+collected,Combination 1 (2D): focus_intensity + SFI,HDBSCAN,0.5473973289822738,0.44253701757294495,32,255,1286,
+collected,Combination 2 (2D): focus_intensity + H_norm,KMeans,0.5353948068226295,0.6591403057681763,4,0,1286,
+collected,Combination 2 (2D): focus_intensity + H_norm,GMM,0.47728230277253203,0.7390783698485863,4,0,1286,
+collected,Combination 2 (2D): focus_intensity + H_norm,HDBSCAN,0.4940298683218125,0.6078376118555332,23,453,1286,
+collected,Combination 3 (3D): focus_intensity + SFI + H_norm,KMeans,0.5270939447957705,0.6705141152458063,4,0,1286,
+collected,Combination 3 (3D): focus_intensity + SFI + H_norm,GMM,0.29621416293483327,3.6691314101640717,4,0,1286,
+collected,Combination 3 (3D): focus_intensity + SFI + H_norm,HDBSCAN,0.4757570842285767,0.6382055765916772,22,529,1286,

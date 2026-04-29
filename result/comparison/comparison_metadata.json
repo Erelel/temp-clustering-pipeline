@@ -1,0 +1,9 @@
+{
+  "input_rows": 1600,
+  "feature_rows": 1600,
+  "dropped_rows": 0,
+  "duration_unit_assumption": "seconds",
+  "session_source_column": "N_sessions",
+  "app_duration_source_column": "foreground_apps_and_durations",
+  "hdbscan_backend": "sklearn.cluster.HDBSCAN"
+}
